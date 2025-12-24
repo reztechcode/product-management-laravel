@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class HomeController extends Controller
+{
+    public function home(){
+        return view('home');
+    }
+
+    public function about(){
+        return view('about');
+    }
+
+    public function contact(){
+        $data = [
+            'name' => 'John Doe',
+            'email' => 'test@example.com'
+        ];
+        return view('contact', $data);
+    }
+
+
+}
